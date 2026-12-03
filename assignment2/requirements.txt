@@ -1,0 +1,17 @@
+# Python 3.11 (MediaPipe 0.10.14 does not support newer versions)
+numpy==1.26.4
+pandas==3.0.6
+scikit-learn==1.9.1
+matplotlib==3.11.2
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.14
+torch==2.15.0
+torchvision==0.29.2
+# notebook + PDF export
+jupyter==1.1.1
+ipykernel==7.4.0
+nbconvert==7.17.2
+nbformat==5.11.1
+playwright==1.65.3
+# only needed to rebuild the notebook from notebook_build/
+black
