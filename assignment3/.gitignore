@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+# the private .MOV footage (only needed to re-run the extraction)
+raw_videos/
+# optional: skeleton overlay videos (about 100 MB), remove this line to upload them
+videos/
+# local tooling that generates the notebook (not part of the deliverable)
+notebook_build/
